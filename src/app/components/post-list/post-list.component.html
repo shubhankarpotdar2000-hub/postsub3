@@ -1,0 +1,18 @@
+<mat-card class="example-card card h-100">
+ 
+  <mat-card-title>{{info.title}}</mat-card-title>
+  <mat-card-content>
+    <p>{{info.body}}</p>
+    
+  </mat-card-content>
+
+  <mat-card-actions class="d-flex justify-content-between">
+    <button
+    (click)="onEditcard(info)"
+    mat-raised-button color="primary">EDIT</button>
+    <button
+    (click)="onremovecard(info.id)"
+    mat-raised-button color="warn">REMOVE</button>
+  </mat-card-actions>
+
+</mat-card>

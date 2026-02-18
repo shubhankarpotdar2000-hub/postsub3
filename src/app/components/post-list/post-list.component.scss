@@ -1,0 +1,19 @@
+.card{
+    width: 230px;
+    border-top-right-radius: 29px;
+    border-bottom-left-radius: 29px;
+
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 10px rgba(83, 6, 227, 0.12);
+  cursor: pointer;
+  background-color: rgb(150, 128, 216);
+}
+
+mat-card-content{
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
